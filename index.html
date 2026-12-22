@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Joshua Mitchell-Fatunji — web developer & UI/UX designer in Nigeria. Coding since 2021, freelancing 2+ years. Flagship work: QR lecture attendance system, StoreAudit AI, LocalFix.">
+<meta name="author" content="Joshua Mitchell-Fatunji">
+<meta name="theme-color" content="#fdf3e3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17100c" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Joshua Mitchell-Fatunji — Web Developer & UI/UX Designer">
+<meta property="og:description" content="I build websites & products people actually use. Computer Science student at Redeemer's University, Nigeria — available for internships & freelance, remote worldwide.">
+<meta property="og:image" content="assets/joshua.jpg">
+<meta property="og:image:alt" content="Portrait of Joshua Mitchell-Fatunji">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Joshua Mitchell-Fatunji — Web Developer & UI/UX Designer">
+<meta name="twitter:description" content="I build websites & products people actually use. Available for internships & freelance, remote worldwide.">
+<meta name="twitter:image" content="assets/joshua.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23221612'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='800' fill='%23fdf3e3' text-anchor='middle'%3EJ%3Ctspan fill='%23e4572e'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+<title>Joshua Mitchell-Fatunji — Web Developer &amp; UI/UX Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fdf3e3; --bg2:#f7e8d0; --card:#fffaf0; --ink:#221612; --muted:#7c6656;
+  --line:#e6d3b8; --accent:#e4572e; --accent-ink:#fff7ec; --green:#2f5d50;
+  --chip:#f3e2c6; --shadow:0 18px 40px rgba(90,50,20,.14);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#17100c;--bg2:#201611;--card:#241812;--ink:#f7ead8;--muted:#c2a98f;--line:#3d2a1e;--accent:#ff7a45;--accent-ink:#221006;--green:#7fc7ae;--chip:#322016;--shadow:0 18px 40px rgba(0,0,0,.45)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 14px}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.02;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:800}
+.lede{color:var(--muted);font-size:1.05rem;max-width:620px;margin:14px 0 0}
+section{padding:72px 0 8px}
+/* pill nav */
+.nav{position:sticky;top:14px;z-index:50;display:flex;justify-content:center;padding:14px 12px 0}
+.nav-inner{display:flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px;box-shadow:var(--shadow);max-width:100%;overflow-x:auto;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav a{text-decoration:none;font-size:.9rem;font-weight:600;padding:9px 14px;border-radius:999px;white-space:nowrap;min-height:38px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--chip)}
+.nav a.cta{background:var(--accent);color:var(--accent-ink)}
+.nav .brand{font-family:"Bricolage Grotesque";font-weight:800;padding:9px 10px 9px 16px}
+.nav .brand span{color:var(--accent)}
+/* hero */
+.hero{padding:56px 0 0;display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center}
+.avail{display:inline-flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.85rem;font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;background:#2e9e5b;box-shadow:0 0 0 4px rgba(46,158,91,.18);animation:pulse 2.2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(46,158,91,.05)}}
+h1{font-size:clamp(2.7rem,7.2vw,5.1rem);font-weight:800;margin-top:22px}
+h1 em{font-style:normal;color:var(--accent)}
+.hero-sub{font-size:clamp(1.05rem,2.4vw,1.25rem);color:var(--muted);max-width:560px;margin:20px 0 0}
+.hero-sub strong{color:var(--ink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:.98rem;font-family:inherit;color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:hover{transform:translateY(-1px)}
+.portrait{position:relative}
+.portrait img{width:100%;aspect-ratio:4/4.6;object-fit:cover;border-radius:28px;border:1px solid var(--line);display:block;box-shadow:var(--shadow)}
+.portrait figcaption{position:absolute;left:14px;bottom:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:.82rem;font-weight:600;box-shadow:var(--shadow)}
+.portrait figcaption span{display:block;color:var(--muted);font-weight:500;font-size:.76rem}
+/* stats */
+.stats{margin-top:52px;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:22px;background:var(--card);overflow:hidden}
+.stat{padding:22px 20px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{font-family:"Bricolage Grotesque";font-size:2rem;display:block;line-height:1}
+.stat b i{font-style:normal;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.86rem;display:block;margin-top:7px}
+/* services */
+.rows{margin-top:34px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:64px 1fr 1.2fr auto;gap:18px;align-items:center;padding:24px 6px;border-bottom:1px solid var(--line)}
+.row .num{font-family:"IBM Plex Mono";color:var(--accent);font-weight:600}
+.row h3{font-size:1.35rem}
+.row p{color:var(--muted);margin:0;font-size:.96rem}
+.tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tag{font-family:"IBM Plex Mono";font-size:.7rem;background:var(--chip);border-radius:999px;padding:5px 10px;white-space:nowrap}
+/* work */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 22px}
+.filter{min-height:40px;padding:9px 17px;border-radius:999px;border:1px solid var(--line);background:var(--card);font:inherit;font-weight:600;cursor:pointer;color:var(--ink)}
+.filter[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;grid-column:span 2}
+.card.flagship{grid-column:span 3}
+.card.flagship .visual{aspect-ratio:16/8.6}
+.card.flagship .card-body h3{font-size:1.7rem}
+.card.flagship .card-body p{font-size:1rem}
+@media(max-width:1020px) and (min-width:821px){
+  .card{grid-column:span 3}
+  .card.flagship{grid-column:span 6}
+}
+.card.hide{display:none}
+.visual{aspect-ratio:16/9.5;padding:22px;position:relative;overflow:hidden}
+.v-qr{background:linear-gradient(135deg,#2f5d50,#1d3d34)}
+.v-store{background:linear-gradient(135deg,#e4572e,#b93c17)}
+.v-local{background:linear-gradient(135deg,#f2b04a,#e4572e)}
+.v-ai{background:linear-gradient(135deg,#3a4a8c,#222d5c)}
+.v-pixel{background:linear-gradient(135deg,#7a3b8f,#4a2260)}
+.v-port{background:linear-gradient(135deg,#221612,#4a2c1c)}
+.v-ify{background:linear-gradient(135deg,#c98a2d,#8c5a14)}
+.mock{background:rgba(255,250,240,.96);border-radius:14px;padding:16px;height:100%;color:#221612;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.mock .bar{display:flex;gap:6px;margin-bottom:14px}
+.mock .bar i{width:9px;height:9px;border-radius:50%;background:#e6d3b8}
+.mock .bar i:first-child{background:#e4572e}
+.qrbox{display:flex;gap:16px;align-items:center}
+.qr{width:92px;height:92px;flex:none;border-radius:10px;background:
+ conic-gradient(#221612 25%,#fff 0 50%,#221612 0 75%,#fff 0);background-size:23px 23px;border:8px solid #fff;outline:1px solid #e6d3b8}
+.badge{position:absolute;top:14px;right:14px;background:rgba(34,22,18,.85);color:#fff7ec;font-family:"IBM Plex Mono";font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px;border-radius:999px;z-index:2}
+.mock-title{font-family:"Bricolage Grotesque";font-weight:800;font-size:1.12rem;line-height:1.15;margin:0 0 4px}
+.mock-sub{color:#7c6656;font-size:.82rem;margin:0 0 12px}
+.mock-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #ecdcC4;font-size:.85rem;font-weight:600}
+.mock-row .st{font-family:"IBM Plex Mono";font-size:.68rem;padding:3px 9px;border-radius:999px;background:#f3e2c6;white-space:nowrap}
+.mock-row .st.ok{background:#dcefe2;color:#1d5c3a}
+.mock-row .st.warn{background:#fbe3d3;color:#9a3d14}
+.mchips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.mchip{font-size:.74rem;font-weight:600;background:#f3e2c6;border-radius:999px;padding:5px 11px}
+.mchip.on{background:#221612;color:#fdf3e3}
+.searchbar{border:1.5px solid #e6d3b8;border-radius:999px;padding:10px 16px;color:#7c6656;font-size:.88rem;display:flex;justify-content:space-between;gap:10px;background:#fff}
+.monogram{font-family:"Bricolage Grotesque";font-weight:800;font-size:3.4rem;line-height:1;color:#8c5a14}
+.card-body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{font-size:1.45rem}
+.card-body p{color:var(--muted);margin:0;font-size:.96rem;flex:1}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.meta .stack{font-family:"IBM Plex Mono";font-size:.74rem;color:var(--muted)}
+.meta a{font-weight:700;font-size:.9rem;color:var(--accent);text-decoration:none;padding:8px 2px;min-height:36px;display:inline-flex;align-items:center}
+/* process / about */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.cred{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--line)}
+.cred li{display:flex;justify-content:space-between;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line);font-size:.95rem}
+.cred li span{color:var(--muted);font-family:"IBM Plex Mono";font-size:.78rem;white-space:nowrap;padding-top:3px}
+/* contact */
+.contact{margin:76px 0 0;background:var(--ink);color:var(--bg);border-radius:30px;padding:clamp(30px,6vw,56px)}
+.contact h2{color:var(--bg)}
+.contact .lede{color:var(--muted)}
+@media (prefers-color-scheme:dark){.contact{background:var(--card);color:var(--ink)}.contact h2{color:var(--ink)}}
+.emailrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.email{font-family:"IBM Plex Mono";font-size:clamp(.95rem,3vw,1.2rem);background:rgba(127,127,127,.14);border:1px solid var(--line);padding:14px 18px;border-radius:14px;word-break:break-all}
+.copybtn{background:var(--accent);color:var(--accent-ink);border:0;border-radius:999px;min-height:48px;padding:12px 22px;font:inherit;font-weight:700;cursor:pointer}
+.socials{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;text-decoration:none}
+.socials a:hover{background:var(--accent);color:var(--accent-ink)}
+.socials svg{width:20px;height:20px;fill:currentColor}.socials svg[fill="none"]{fill:none}
+footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:34px 0 44px;color:var(--muted);font-size:.88rem}
+footer .mono{font-size:.8rem}
+@media(max-width:820px){
+  .hero{grid-template-columns:1fr;gap:32px;padding-top:38px}
+  .portrait img{aspect-ratio:4/3.4}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{border-bottom:1px solid var(--line)}
+  .grid,.two{grid-template-columns:1fr}
+  .card,.card.flagship{grid-column:span 1}
+  .card.flagship .visual{aspect-ratio:16/9.5}
+  .row{grid-template-columns:44px 1fr;gap:10px 14px}
+  .row p{grid-column:2}
+  .row .tags{grid-column:2;justify-content:flex-start}
+  section{padding-top:56px}
+  .nav a{padding:9px 9px;font-size:.84rem}
+  .nav .brand{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="nav-inner">
+    <span class="brand">Joshua<span>.</span></span>
+    <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a>
+    <a class="cta" href="#contact">Hire me</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header class="hero">
+    <div>
+      <span class="avail"><span class="dot"></span> Available for internships &amp; freelance</span>
+      <h1>I build websites &amp; products people <em>actually use.</em></h1>
+      <p class="hero-sub">I'm <strong>Joshua Mitchell-Fatunji</strong> — a Computer Science student at Redeemer's University, Nigeria, and a web developer &amp; UI/UX designer coding since 2021 and freelancing for 2+ years.</p>
+      <div class="btns">
+        <a class="btn primary" href="#work">See selected work ↓</a>
+        <a class="btn" href="https://joshua-portfolio.framer.website" target="_blank" rel="noopener">Framer portfolio ↗</a>
+      </div>
+    </div>
+    <figure class="portrait" style="margin:0">
+      <img src="assets/joshua.jpg" alt="Portrait of Joshua Mitchell-Fatunji">
+      <figcaption>Joshua Mitchell-Fatunji<span>Ogun State, Nigeria · Remote worldwide</span></figcaption>
+    </figure>
+  </header>
+
+  <div class="stats" aria-label="Highlights">
+    <div class="stat"><b>5<i>+</i></b><span>Years programming, since 2021</span></div>
+    <div class="stat"><b>2<i>+</i></b><span>Years professional freelance work</span></div>
+    <div class="stat"><b>7</b><span>Selected projects below</span></div>
+    <div class="stat"><b>C1</b><span>EF SET English proficiency</span></div>
+  </div>
+
+  <section id="services">
+    <p class="eyebrow">01 — Services</p>
+    <h2>What I can build for you</h2>
+    <p class="lede">One person, end to end: design in Figma, build in code, ship it live.</p>
+    <div class="rows">
+      <div class="row"><span class="num">/01</span><h3>Web Development</h3><p>Fast, responsive websites and web apps — hand-coded frontend, Python backends where the product needs one.</p><div class="tags"><span class="tag">HTML/CSS/JS</span><span class="tag">Python</span><span class="tag">Flask</span></div></div>
+      <div class="row"><span class="num">/02</span><h3>UI/UX Design</h3><p>Audits, information architecture, wireframes and design systems that make products easier to use — not just prettier.</p><div class="tags"><span class="tag">Figma</span><span class="tag">Design systems</span><span class="tag">Research</span></div></div>
+      <div class="row"><span class="num">/03</span><h3>Framer Sites</h3><p>Marketing and portfolio sites in Framer that clients can update themselves, without giving up custom design.</p><div class="tags"><span class="tag">Framer</span><span class="tag">Landing pages</span></div></div>
+      <div class="row"><span class="num">/04</span><h3>AI-Assisted Products</h3><p>Practical AI tools that solve a real workflow problem — like scoring e-commerce stores or automating attendance.</p><div class="tags"><span class="tag">AI tooling</span><span class="tag">Automation</span></div></div>
+    </div>
+  </section>
+
+  <section id="work">
+    <p class="eyebrow">02 — Selected Work</p>
+    <h2>Flagships first</h2>
+    <p class="lede">Real projects, in the order I'd walk you through them. Filter by the kind of work you're hiring for.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="filter" data-f="all" aria-pressed="true">All work</button>
+      <button class="filter" data-f="product" aria-pressed="false">Products</button>
+      <button class="filter" data-f="web" aria-pressed="false">Websites</button>
+      <button class="filter" data-f="ux" aria-pressed="false">UI/UX</button>
+    </div>
+
+    <div class="grid" id="grid">
+      <article class="card flagship" data-cat="product">
+        <div class="visual v-qr"><span class="badge">Flagship · Product</span>
+          <div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div>
+            <div class="qrbox"><div class="qr"></div>
+              <div style="flex:1;min-width:0"><p class="mock-title">Lecture attendance</p><p class="mock-sub">Scan to mark present — code refreshes automatically so it can't be shared.</p>
+              <div class="mchips"><span class="mchip on">GPS verified</span><span class="mchip">Offline mode</span><span class="mchip">Cloud sync</span></div></div>
+            </div></div></div>
+        <div class="card-body">
+          <h3>QR Lecture Attendance System</h3>
+          <p>My flagship build: rotating signed QR codes, GPS geofencing, offline mode, a desktop app and cloud sync — so lecture attendance takes seconds, not a paper register.</p>
+          <div class="meta"><span class="stack">Python · Flask · SQLite · Desktop app</span><a href="mailto:joshuamitch08@gmail.com?subject=QR%20Attendance%20System%20demo">Request a demo ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card flagship" data-cat="product">
+        <div class="visual v-store"><span class="badge">Flagship · AI Tool</span>
+          <div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div>
+            <p class="mock-title">Store audit <span style="color:#e4572e">0–100</span></p>
+            <div class="mock-row">SEO &amp; discoverability <span class="st ok">Checked</span></div>
+            <div class="mock-row">Pricing &amp; CTAs <span class="st warn">Fix first</span></div>
+            <div class="mock-row">Trust signals <span class="st ok">Checked</span></div>
+          </div></div>
+        <div class="card-body">
+          <h3>StoreAudit AI</h3>
+          <p>An AI-powered audit tool that scores e-commerce stores 0–100 on SEO, product discoverability, pricing, CTAs and trust signals — with batch mode ranking stores worst-first.</p>
+          <div class="meta"><span class="stack">Python · AI APIs · Data</span><a href="https://github.com/playful-halo/store-audit-ai" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="ux">
+        <div class="visual v-local"><span class="badge">UI/UX Case Study</span>
+          <div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div>
+            <p class="mock-title">Book an appointment</p><p class="mock-sub">Precious Eye Clinic — eye test &amp; consultation</p>
+            <div class="mchips"><span class="mchip on">Today</span><span class="mchip">Tomorrow</span><span class="mchip">This week</span></div>
+            <div class="mchips"><span class="mchip">9:00</span><span class="mchip on">11:30</span><span class="mchip">14:00</span></div>
+          </div></div>
+        <div class="card-body">
+          <h3>LocalFix — Precious Eye Clinic</h3>
+          <p>SkillMe UI/UX internship case study: heuristic audit with annotated screenshots, then information architecture and desktop + mobile wireframes for booking appointments.</p>
+          <div class="meta"><span class="stack">Figma · FigJam · Research</span><a href="mailto:joshuamitch08@gmail.com?subject=LocalFix%20case%20study">See the case study ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="product web">
+        <div class="visual v-ai"><span class="badge">Web App</span>
+          <div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div>
+            <p class="mock-title">Find the right AI tool</p>
+            <div class="searchbar"><span>Search AI tools…</span><span>⌕</span></div>
+            <div class="mchips"><span class="mchip on">Writing</span><span class="mchip">Images</span><span class="mchip">Code</span><span class="mchip">Audio</span></div>
+          </div></div>
+        <div class="card-body">
+          <h3>Ai Discover</h3>
+          <p>A discovery experience for finding AI tools by what you need them to do — search and categories instead of endless lists.</p>
+          <div class="meta"><span class="stack">Web · UI Design</span><a href="mailto:joshuamitch08@gmail.com?subject=Ai%20Discover">Ask me about it ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="web">
+        <div class="visual v-pixel"><span class="badge">Company Site</span>
+          <div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div>
+            <p class="mock-title">Websites that win clients</p><p class="mock-sub">Pixelflowdesigns — web design studio</p>
+            <div class="mchips"><span class="mchip on">Web design</span><span class="mchip">UI/UX</span><span class="mchip">Branding</span></div>
+          </div></div>
+        <div class="card-body">
+          <h3>Pixelflowdesigns</h3>
+          <p>My own web design company — client websites and design services, run alongside my studies and freelance work.</p>
+          <div class="meta"><span class="stack">Web Design · Branding</span><a href="https://pixelflow.mydurable.com" target="_blank" rel="noopener">Visit site ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="web ux">
+        <div class="visual v-port"><span class="badge">Portfolio</span>
+          <div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div>
+            <p class="mock-title">Joshua Mitchell-Fatunji</p><p class="mock-sub">Web developer &amp; UI/UX designer</p>
+            <div class="mchips"><span class="mchip on">Work</span><span class="mchip">About</span><span class="mchip">Blog</span><span class="mchip">Contact</span></div>
+          </div></div>
+        <div class="card-body">
+          <h3>Portfolio Project</h3>
+          <p>My live Framer portfolio — seven projects and writing, designed and built end to end.</p>
+          <div class="meta"><span class="stack">Framer · Design System</span><a href="https://joshua-portfolio.framer.website" target="_blank" rel="noopener">Visit site ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="web">
+        <div class="visual v-ify"><span class="badge">Business Website</span>
+          <div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div>
+            <p class="monogram">J4</p><p class="mock-sub" style="margin-top:8px">Ifymitch J4 — business website, 2025</p>
+          </div></div>
+        <div class="card-body">
+          <h3>Ifymitch J4</h3>
+          <p>A business website designed and built for a client in 2025 — part of my freelance client work.</p>
+          <div class="meta"><span class="stack">Web Design · Development</span><a href="mailto:joshuamitch08@gmail.com?subject=Ifymitch%20J4%20website">Ask me about it ↗</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="process">
+    <p class="eyebrow">03 — Process</p>
+    <h2>How a project runs</h2>
+    <div class="rows">
+      <div class="row"><span class="num">01</span><h3>Understand</h3><p>What the product must do, who it's for, and what "done" looks like — before any pixels.</p><div class="tags"></div></div>
+      <div class="row"><span class="num">02</span><h3>Design</h3><p>Wireframes to high-fidelity in Figma, with a small design system so everything stays consistent.</p><div class="tags"></div></div>
+      <div class="row"><span class="num">03</span><h3>Build</h3><p>Hand-coded frontend, AI-assisted where it speeds things up — I review and own every line that ships.</p><div class="tags"></div></div>
+      <div class="row"><span class="num">04</span><h3>Ship &amp; refine</h3><p>Live, checked on phone and desktop, then improved from real feedback.</p><div class="tags"></div></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="two">
+      <div>
+        <p class="eyebrow">04 — About</p>
+        <h2>Student by day,<br>builder always.</h2>
+        <p class="lede">I'm in my second year of B.Sc. Computer Science at Redeemer's University (graduating September 2029), running Pixelflowdesigns, and interning in UI/UX at SkillMe — where my first two weeks of work were approved. I code the frontend personally and use AI tools to move faster on larger features.</p>
+        <p class="lede">Currently open to internships and freelance projects, remote from Nigeria.</p>
+      </div>
+      <ul class="cred">
+        <li>B.Sc. Computer Science, Redeemer's University <span>2025 — 2029</span></li>
+        <li>UI/UX Design Intern, SkillMe <span>2026 — now</span></li>
+        <li>Founder, Pixelflowdesigns <span>Ongoing</span></li>
+        <li>Freelance web &amp; UI/UX designer <span>2024 — now</span></li>
+        <li>Zuri Training — Frontend track <span>2023</span></li>
+        <li>Bournvita Tech Bootcamp <span>2021 · 2022</span></li>
+        <li>EF SET English <span>C1</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:8px">
+    <div class="contact">
+      <p class="eyebrow">05 — Contact</p>
+      <h2>Have a role or a project?<br>Let's talk.</h2>
+      <p class="lede">Internships, freelance builds, or a website that needs fixing — my inbox is open.</p>
+      <div class="emailrow">
+        <span class="email" id="email">joshuamitch08@gmail.com</span>
+        <button class="copybtn" id="copy" type="button">Copy email</button>
+        <a class="btn" href="mailto:joshuamitch08@gmail.com">Send email ↗</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/playful-halo" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></a>
+        <a href="https://www.linkedin.com/in/joshua-mitchell-fatunji" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.03-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg></a>
+        <a href="https://x.com/joshuamitch14" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.24l-4.89-6.4L6.47 22H3.34l7.24-8.28L2.4 2h6.4l4.42 5.85L18.9 2zm-1.1 18.1h1.73L7.86 3.8H6.01L17.8 20.1z"/></svg></a>
+        <a href="https://www.instagram.com/pixelflowdesigns" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85C2.42 3.92 3.94 2.38 7.15 2.27 8.42 2.21 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.22a4.02 4.02 0 1 1 0-8.04 4.02 4.02 0 0 1 0 8.04zm6.4-11.85a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9z"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Joshua Mitchell-Fatunji · Pixelflowdesigns</span>
+    <span class="mono">Lagos time <span id="clock">--:--</span> WAT · Designed &amp; built by Joshua</span>
+  </footer>
+</main>
+
+<script>
+(function(){
+  // Work filter
+  var btns=document.querySelectorAll('.filter'),cards=document.querySelectorAll('#grid .card');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed','false')});
+    b.setAttribute('aria-pressed','true');
+    var f=b.getAttribute('data-f');
+    cards.forEach(function(c){
+      var show=f==='all'||(' '+c.getAttribute('data-cat')+' ').indexOf(' '+f+' ')>=0;
+      c.classList.toggle('hide',!show);
+    });
+  })});
+  // Copy email
+  var copy=document.getElementById('copy');
+  copy.addEventListener('click',function(){
+    var email=document.getElementById('email').textContent.trim();
+    function done(){copy.textContent='Copied ✓';setTimeout(function(){copy.textContent='Copy email'},2000)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(email).then(done).catch(done)}
+    else{var t=document.createElement('textarea');t.value=email;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}t.remove();done()}
+  });
+  // Lagos clock
+  var clock=document.getElementById('clock');
+  function tick(){
+    try{clock.textContent=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Africa/Lagos'}).format(new Date())}
+    catch(e){clock.textContent=''}
+  }
+  tick();setInterval(tick,30000);
+})();
+</script>
+</body>
+</html>
